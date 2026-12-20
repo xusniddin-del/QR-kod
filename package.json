@@ -1,0 +1,5 @@
+{
+  "name": "qr-sayt",
+  "private": true,
+  "dependencies": { "@vercel/blob": "^3.0.0" }
+}
